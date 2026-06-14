@@ -1,0 +1,275 @@
+MATHEMATICS FOR DATA SCIENCE
+& ANALYTICS (25MT1306E)
+
+Pre-requisites
+• Basic knowledge of Probability and Statistics (mean, variance, distributions)
+• Fundamentals of Linear Algebra (vectors, matrices)
+• Programming in Python (NumPy, Pandas, basic visualization)
+• Basic understanding of financial markets (stocks, indices, trading concepts)
+Primary Differentiator
+This course focuses on algorithmic and high-frequency trading foundations required for financial analytics, following the progression:
+financial data → statistical & time series modeling → trading strategy development → execution systems → performance evaluation
+• CASE–PBL (Case-based Problem Based Learning): Each module includes financial case studies derived from real market data such as stock prices, trading signals, and portfolio datasets.
+• Python-supported computational finance: Use of scientific computing libraries such as NumPy, Pandas, Matplotlib, and Scikit-learn for implementing trading strategies, statistical models, and machine learning techniques.
+TABLE 1 – COURSE OUTCOMES (COs)
+
+
+
+
+TABLE 2 – MODULE-WISE SYLLABUS 
+Course: Mathematics for Data Science & Analytics (MDSA) 
+Pedagogy: CASE-PBL 
+Total Modules: 6 
+Design Intent: Mathematical + analytical foundations for data science
+
+TABLE – MODULE WISE SYLLABUS
+
+
+
+
+TABLE 3: CASE-PBL STRUCTURE + 12-WEEK LESSON FLOW 
+Course: Mathematics for Data Science & Analytics 
+Pedagogy: CASE-PBL 
+Structure: 6 Modules × 2 Weeks each
+
+
+
+TABLE 4: WEEKLY LAB EXPERIMENTS (With Elaborated Lab Use Case Descriptions) 
+Each module → 2 labs
+
+
+
+
+TABLE 5 — WEEKLY PROBLEM SET (Single Consolidated, Elaborated Table) 
+Course: Mathematics for Data Science & Analytics (MDSA) 
+Pedagogy: CASE-PBL 
+Nature: Mathematical problem solving + Python implementation + interpretation 
+Problems per week: 6 
+Submission style: Jupyter notebook + short PDF summary per week
+
+
+
+
+
+
+
+TABLE 6 – REFERENCE BOOKS (LATEST, GLOBAL, MODULE-ALIGNED)
+
+
+
+TABLE 7 – MOOCs / ONLINE LEARNING PATHWAYS
+
+
+Table 8: 25 Capstone Project Usecases (each covers M1–M6) + Dataset Links
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+CO# | Course Outcome Statement | NBA PO Mapping | BTL
+CO1 | Understand financial markets, trading participants, algorithmic trading fundamentals, and financial data types and sources, and apply basic data preprocessing techniques for market data analysis. | PO1 | 3
+CO2 | Apply portfolio theory concepts including risk-return analysis, efficient frontier, and asset pricing models such as CAPM and Fama-French for financial decision-making. | PO1, PO2 | 3
+CO3 | Apply probability theory and random variable models to quantify uncertainty and analyze probabilistic events in data-driven problems. | PO1, PO2 | 4
+CO4 | Perform statistical inference including parameter estimation, confidence intervals, and hypothesis testing to draw conclusions from sample data. | PO1, PO4 | 5
+CO5 | Analyze relationships between variables using covariance, correlation, and regression mathematics for data analysis and prediction. | PO1, PO2 | 5
+CO6 | Analyze data analytics, visualization, and interpretation techniques using Python to communicate insights, evaluate models, and support data-driven decision making. | PO3, PO5, PO10 | 5
+Module No. | Module Title | Detailed Syllabus Coverage | Python Libraries / Tools Used | Mapped CO
+Module 1 |  Data Science Foundations & Data Preprocessing | Introduction to data science; types of data (structured, unstructured); data sources; data lifecycle (collection → cleaning → analysis → interpretation); data cleaning techniques (missing values, duplicates, outliers); data transformation and feature preparation; data quality and integrity; introduction to data analysis workflow. | Pandas, NumPy | C01
+Module 2 | Descriptive Statistics & Exploratory Data Analysis | Types of data and measurement scales; measures of central tendency (mean, median, mode); measures of dispersion (variance, standard deviation, range, interquartile range); percentiles and quartiles; covariance and correlation; exploratory data analysis; data summarization and visualization techniques for understanding dataset characteristics. | Pandas, Matplotlib, Seaborn | CO2
+Module 3 | Probability and Random Variables | Basic probability concepts; sample space and events; conditional probability; Bayes theorem; discrete and continuous random variables; probability distributions (Bernoulli, Binomial, Normal); expectation and variance; probabilistic reasoning in data analysis. | NumPy, SciPy | CO3
+Module 4 | Statistical Inference | Sampling and sampling distributions; Central Limit Theorem; parameter estimation; confidence intervals; hypothesis testing; p-values and significance levels; Type I and Type II errors; interpretation of statistical results in data-driven decision making. | SciPy, Pandas | CO4
+
+Module 5 | Correlation and Regression Analysis | Covariance and correlation analysis; simple linear regression; introduction to multiple regression; regression assumptions; residual analysis; multicollinearity concept; model interpretation and evaluation for analytical decision making. | NumPy, Pandas, statsmodels | CO5
+Module 6 | Data Analytics, Visualization & Interpretation |  Advanced visualization; data storytelling; pattern discovery; model interpretation; evaluation metrics (MSE, RMSE, MAE, R²); reporting insights; decision making; ethics in data analytics. | Pandas, NumPy, Matplotlib, Seaborn | CO6
+Week | Module | Case Study Title | Detailed Case Execution Focus | Mathematical Concepts Covered | Python / Tool Focus | Weekly Deliverable
+Week 1 | Module 1 | Data Collection & Cleaning for Retail Dataset | Load raw retail dataset; identify missing values, duplicates, and inconsistencies; perform cleaning operations. | Data preprocessing concepts, data quality | Pandas | Cleaned dataset + preprocessing report
+Week 2 | Module 1 | Feature Engineering & Data Preparation | Transform variables, encode categorical data, normalize features, and prepare dataset for analysis. | Data transformation, feature preparation | Pandas, NumPy | Processed dataset + transformation notebook
+Week 3 | Module 2 | Statistical Summary of Sales Data | Compute mean, median, variance, and standard deviation for sales dataset and interpret results. | Central tendency, dispersion | Pandas | Statistical summary report
+Week 4 | Module 2 | Exploratory Data Analysis of Energy Data | Perform EDA using visualizations (histograms, scatter plots, boxplots) to identify patterns. | Correlation, distribution analysis | Pandas, Matplotlib, Seaborn | EDA notebook with visual insights
+Week 5 | Module 3 | Probability Modeling of Customer Behavior | Compute probabilities of purchase events and analyze likelihood of customer actions. | Probability, conditional probability | Python, NumPy | Probability analysis notebook
+Week 6 | Module 3 | Simulation of Probability Distributions | Simulate Binomial and Normal distributions and compare theoretical vs empirical results. | Random variables, distributions, expectation | NumPy, SciPy, Matplotlib | Simulation report + plots
+Week 7 | Module 4 | Sampling and CLT Demonstration | Draw samples from dataset and demonstrate Central Limit Theorem using simulation. | Sampling distributions, CLT | NumPy, Matplotlib | CLT visualization report
+Week 8 | Module 4 | A/B Testing for Marketing Strategy | Conduct hypothesis testing comparing two marketing strategies and interpret results. | Hypothesis testing, p-values, confidence intervals | SciPy, Pandas | Hypothesis testing report
+Week 9 | Module 5 | Correlation Analysis in Advertising Dataset | Compute covariance and correlation between advertising spend and sales; interpret relationships. | Covariance, correlation | Pandas, Matplotlib | Correlation analysis report
+Week 10 | Module 5 | Regression Modeling for Price Prediction | Build and interpret linear regression model; analyze coefficients and residuals. | Linear regression, residual analysis | NumPy, statsmodels | Regression model notebook
+Week 11 | Module 6 | Data Visualization & Storytelling | Create advanced visualizations and present insights using charts and dashboards. | Visualization concepts, pattern recognition | Matplotlib, Seaborn | Visualization dashboard
+Week 12 | Module 6 | End-to-End Analytics & Decision Making | Perform full pipeline: data cleaning → EDA → regression → interpretation → final report. | Integrated analytics, decision-making | Pandas, NumPy, Matplotlib, Seaborn | Final analytics report + presentation
+Week | Lab Title | Lab Use Case (Elaborated) | Mathematical Objective | Python Objective | Outcome
+Week 1 | Data Cleaning and Preprocessing | Load a raw dataset with missing values, duplicates, and inconsistencies. Apply techniques to clean and prepare data for analysis. | Understand data quality, missing value handling | Use Pandas for cleaning and preprocessing | Clean dataset ready for analysis
+Week 2 | Feature Engineering and Transformation | Transform variables, normalize numerical features, and encode categorical variables for analysis readiness. | Understand data transformation and feature preparation | Apply Pandas and NumPy for transformations | Processed dataset with engineered features
+Week 3 | Statistical Summary Computation | Compute mean, median, variance, standard deviation, and summarize dataset characteristics. | Central tendency and dispersion | Use Pandas statistical functions | Statistical summary report
+Week 4 | Exploratory Data Analysis & Visualization | Perform EDA using histograms, boxplots, scatter plots to identify trends and outliers. | Distribution analysis, correlation basics | Use Matplotlib and Seaborn for visualization | EDA notebook with insights
+Week 5 | Probability Computation | Calculate probabilities of events using dataset (e.g., customer purchase probability). | Probability rules, conditional probability | Use Python and NumPy for probability calculations | Probability analysis notebook
+Week 6 | Simulation of Random Variables | Simulate Bernoulli, Binomial, and Normal distributions and compare empirical results with theory. | Random variables, distributions | Use NumPy and SciPy for simulation | Distribution plots and analysis
+Week 7 | Sampling and CLT Experiment | Draw multiple samples and demonstrate Central Limit Theorem using sample means. | Sampling distribution, CLT | Use NumPy and Matplotlib for simulation | CLT demonstration report
+Week 8 | Hypothesis Testing (A/B Testing) | Perform hypothesis testing to compare two groups and interpret statistical significance. | Hypothesis testing, p-values, confidence intervals | Use SciPy statistical tests | Hypothesis testing report
+Week 9 | Correlation Analysis | Compute covariance and correlation between variables and interpret relationships. | Covariance, correlation | Use Pandas for computation and visualization | Correlation analysis report
+Week 10 | Linear Regression Modeling | Build a simple linear regression model and interpret coefficients and residuals. | Regression mathematics | Use NumPy or statsmodels for modeling | Regression notebook
+Week 11 | Data Visualization and Storytelling | Create advanced visualizations and present insights effectively using multiple plots. | Pattern recognition, visualization interpretation | Use Matplotlib and Seaborn | Visualization dashboard
+Week 12 | End-to-End Data Analytics Lab | Perform full workflow: data cleaning → EDA → probability → regression → visualization → reporting. | Integrated statistical analysis | Use Pandas, NumPy, Matplotlib, Seaborn | Final analytics report + presentation
+# | # | ID | Elaborated Problem Statement (Clearly Defined) | Math Concept Focus | Python Tools | Expected Artifact
+W1 | M1 | P1.1 | Load a raw dataset and identify missing values, duplicates, and inconsistencies. Apply appropriate cleaning techniques and justify choices. | Data preprocessing, data quality | Pandas | Notebook + cleaned dataset
+W1 | M1 | P1.2 | Implement missing value handling methods (mean, median, mode imputation) and compare their impact on dataset statistics. | Statistical imputation | Pandas, NumPy | Comparison report
+W1 | M1 | P1.3 | Detect and handle outliers using IQR method and visualize before/after impact. | IQR, outlier detection | Pandas, Matplotlib | Visualization + analysis
+W1 | M1 | P1.4 | Perform feature transformation (normalization, standardization) and compare distributions. | Data transformation | NumPy, Pandas | Distribution comparison plots
+W1 | M1 | P1.5 | Encode categorical variables using label encoding and one-hot encoding; compare results. | Encoding techniques | Pandas | Transformed dataset
+W1 | M1 | P1.6 | Build a complete preprocessing pipeline for a dataset and document each step. | Data pipeline concepts | Pandas | Pipeline notebook + summary
+W2 | M2 | P2.1 | Compute mean, median, mode, variance, and standard deviation for a dataset and interpret variability. | Central tendency, dispersion | Pandas | Statistical report
+W2 | M2 | P2.2 | Visualize distributions using histograms and boxplots; identify skewness and outliers. | Distribution analysis | Matplotlib, Seaborn | Visualization notebook
+W2 | M2 | P2.3 | Compute quartiles and percentiles and interpret spread of data. | Quartiles, percentiles | Pandas | Analysis notebook
+W2 | M2 | P2.4 | Calculate covariance between two variables and interpret direction of relationship. | Covariance | Pandas | Covariance report
+W2 | M2 | P2.5 | Compute correlation matrix and visualize using heatmap; interpret relationships. | Correlation | Pandas, Seaborn | Heatmap visualization
+W2 | M2 | P2.6 | Perform full exploratory data analysis on a dataset and summarize key insights. | EDA | Pandas, Matplotlib | EDA report
+W3 | M3 | P3.1 | Compute probability of events from dataset (e.g., purchase/no purchase) using frequency approach. | Basic probability | Python | Probability notebook
+W3 | M3 | P3.2 | Calculate conditional probability (e.g., probability of purchase given discount). | Conditional probability | Pandas | Conditional analysis
+W3 | M3 | P3.3 | Apply Bayes theorem to update probability of an event given new evidence. | Bayes theorem | Python | Bayesian analysis
+W3 | M3 | P3.4 | Simulate Bernoulli trials and estimate probability of success empirically. | Bernoulli distribution | NumPy | Simulation notebook
+W3 | M3 | P3.5 | Generate Binomial distribution and analyze expected outcomes. | Binomial distribution | NumPy | Distribution plots
+W3 | M3 | P3.6 | Generate Normal distribution and verify empirical mean and variance. | Normal distribution | NumPy, Matplotlib | Verification report
+W4 | M4 | P4.1 | Draw samples from dataset and compute sample means to analyze sampling variability. | Sampling distribution | NumPy | Sampling report
+W4 | M4 | P4.2 | Demonstrate Central Limit Theorem using simulation of sample means. | CLT | NumPy, Matplotlib | CLT visualization
+W4 | M4 | P4.3 | Compute confidence interval for population mean using sample data. | Confidence intervals | SciPy | CI report
+W4 | M4 | P4.4 | Perform one-sample hypothesis test to check if mean differs from a given value. | Hypothesis testing | SciPy | Test results
+W4 | M4 | P4.5 | Conduct two-sample hypothesis testing (A/B testing scenario). | Two-sample test | SciPy, Pandas | A/B testing report
+W4 | M4 | P4.6 | Analyze Type I and Type II errors through simulated experiments. | Error analysis | NumPy | Simulation report
+W5 | M5 | P5.1 | Compute covariance between advertising spend and sales; interpret relationship. | Covariance | Pandas | Covariance notebook
+W5 | M5 | P5.2 | Calculate correlation coefficient and visualize relationship using scatter plot. | Correlation | Pandas, Matplotlib | Visualization
+W5 | M5 | P5.3 | Build simple linear regression model using formula and interpret coefficients. | Linear regression | NumPy | Regression notebook
+W5 | M5 | P5.4 | Plot regression line and analyze goodness of fit. | Model fitting | Matplotlib | Plot + interpretation
+W5 | M5 | P5.5 | Compute residuals and analyze residual plots. | Residual analysis | Pandas | Residual report
+W5 | M5 | P5.6 | Detect multicollinearity using correlation matrix among predictors. | Multicollinearity | Pandas | Analysis report
+W6 | M6 | P6.1 | Create advanced visualizations (heatmaps, pair plots) to analyze patterns. | Visualization analysis | Seaborn, Matplotlib | Visualization notebook
+W6 | M6 | P6.2 | Interpret regression results and evaluate model using MSE, RMSE, MAE, R². | Model evaluation | NumPy, Pandas | Evaluation report
+W6 | M6 | P6.3 | Identify patterns and anomalies in dataset using visualization techniques. | Pattern recognition | Pandas, Seaborn | Insight report
+W6 | M6 | P6.4 | Prepare a data storytelling report combining visuals and statistical insights. | Data interpretation | Matplotlib | Storytelling report
+W6 | M6 | P6.5 | Develop a dashboard-style summary using multiple plots for decision making. | Visualization integration | Matplotlib, Seaborn | Dashboard notebook
+W6 | M6 | P6.6 | Perform complete analytics pipeline and present insights for decision making. | Integrated analytics | Pandas, NumPy | Final notebook + PDF summary
+S.No | Book Title | Author(s) | Publisher | Year
+1 | Practical Statistics for Data Scientists: 50+ Essential Concepts Using R and Python (2nd Edition) | Peter Bruce, Andrew Bruce, Peter Gedeck | O’Reilly Media | 2020
+2 | Python Data Science Handbook: Essential Tools for Working with Data | Jake VanderPlas | O’Reilly Media | 2017
+3 | Think Stats: Exploratory Data Analysis (2nd Edition) | Allen B. Downey | O’Reilly Media | 2014
+4 | Probability and Statistics for Engineering and the Sciences | Jay L. Devore | Cengage Learning | 2015
+5 | Applied Linear Algebra and Matrix Analysis | Thomas S. Shores | Springer | 2018
+6 | Regression Analysis by Example (5th Edition) | Samprit Chatterjee, Ali S. Hadi | John Wiley & Sons | 2015
+7 | Data Science from Scratch: First Principles with Python (2nd Edition) | Joel Grus | O’Reilly Media | 2019
+8 | Statistics (4th Edition) | David Freedman, Robert Pisani, Roger Purves | W. W. Norton & Company | 2018
+S.No | Course / Specialization | Platform | Provider | Focus Areas
+1 | Statistics with Python Specialization | Coursera | University of Michigan | Descriptive stats, probability, inference using Python
+2 | Data Analysis with Python | Coursera | IBM | Pandas, NumPy, exploratory data analysis, visualization
+3 | Probability and Statistics | edX | MITx | Probability theory, statistical inference
+4 | Applied Data Analysis | Coursera | Duke University | Statistical thinking, regression analysis
+5 | Python for Data Science | edX | University of California San Diego | Python foundations for analytics, data handling
+6 | Statistical Thinking for Data Science and Analytics | Coursera | Columbia University | Statistical inference, uncertainty, interpretation
+7 | Exploratory Data Analysis in Python | DataCamp | DataCamp | EDA techniques, visualization, data storytelling
+8 | Data Science Essentials with Python | Cisco Networking Academy | IBM | Data modeling, data analysis, storytelling with data
+ID | Capstone Usecase | Usecase Description (What Students Build) | Must-cover Checklist (M1–M6 Coverage) | Dataset (Verified) | Dataset Link
+1 | Retail Sales Analytics | Analyze sales trends, customer behavior, and build regression-based insights. | M1 cleaning; M2 EDA; M3 probability; M4 inference; M5 regression; M6 visualization | Retail Dataset | https://www.kaggle.com/datasets/mkechinov/ecommerce-behavior-data-from-multi-category-store
+2 | House Price Prediction | Build regression model to predict house prices and interpret features. | M1 preprocessing; M2 stats; M3 probability; M4 inference; M5 regression; M6 reporting | Housing Dataset | https://www.kaggle.com/datasets/harlfoxem/housesalesprediction
+3 | Student Performance Analysis | Analyze student scores and identify factors affecting performance. | M1 cleaning; M2 EDA; M3 probability; M4 inference; M5 regression; M6 storytelling | Student Dataset | https://archive.ics.uci.edu/ml/datasets/student+performance
+4 | Electricity Consumption Analysis | Study electricity usage patterns and correlation with weather. | M1 preprocessing; M2 EDA; M3 probability; M4 inference; M5 regression; M6 visualization | Energy Dataset | https://www.kaggle.com/datasets/robikscube/hourly-energy-consumption
+5 | Advertising Impact Analysis | Analyze how ad spending impacts sales using regression models. | M1 cleaning; M2 stats; M3 probability; M4 inference; M5 regression; M6 interpretation | Advertising Dataset | https://www.kaggle.com/datasets/ashydv/advertising-dataset
+6 | Credit Card Fraud Analysis | Identify fraud patterns using statistical analysis and probability. | M1 preprocessing; M2 EDA; M3 probability; M4 inference; M5 regression; M6 reporting | Fraud Dataset | https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud
+7 | Customer Churn Analysis | Analyze customer churn factors and predict likelihood of churn. | M1 cleaning; M2 EDA; M3 probability; M4 inference; M5 regression; M6 visualization | Churn Dataset | https://www.kaggle.com/datasets/blastchar/telco-customer-churn
+8 | Healthcare Data Analysis | Study patient data to identify risk factors and patterns. | M1 preprocessing; M2 stats; M3 probability; M4 inference; M5 regression; M6 reporting | Health Dataset | https://archive.ics.uci.edu/ml/datasets/heart+disease
+9 | Stock Market Trend Analysis | Analyze stock price patterns and relationships between variables. | M1 cleaning; M2 EDA; M3 probability; M4 inference; M5 regression; M6 visualization | Stock Dataset | https://www.kaggle.com/datasets/jacksoncrow/stock-market-dataset
+10 | Movie Revenue Analysis | Analyze movie features affecting revenue and profitability. | M1 preprocessing; M2 stats; M3 probability; M4 inference; M5 regression; M6 reporting | Movie Dataset | https://www.kaggle.com/datasets/tmdb/tmdb-movie-metadata
+11 | Air Quality Analysis | Analyze pollution trends and environmental factors. | M1 cleaning; M2 EDA; M3 probability; M4 inference; M5 regression; M6 visualization | Air Dataset | https://archive.ics.uci.edu/ml/datasets/air+quality
+12 | COVID-19 Data Analysis | Analyze COVID trends and statistical patterns. | M1 preprocessing; M2 stats; M3 probability; M4 inference; M5 regression; M6 reporting | COVID Dataset | https://github.com/CSSEGISandData/COVID-19
+13 | Food Delivery Time Prediction | Analyze delivery time factors and predict delays. | M1 cleaning; M2 EDA; M3 probability; M4 inference; M5 regression; M6 visualization | Delivery Dataset | https://www.kaggle.com/datasets/gauravmalik26/food-delivery-dataset
+14 | Insurance Claim Analysis | Study claims data and identify risk patterns. | M1 preprocessing; M2 stats; M3 probability; M4 inference; M5 regression; M6 reporting | Insurance Dataset | https://www.kaggle.com/datasets/mirichoi0218/insurance
+15 | Employee Salary Analysis | Analyze salary trends and factors affecting compensation. | M1 cleaning; M2 EDA; M3 probability; M4 inference; M5 regression; M6 visualization | Salary Dataset | https://www.kaggle.com/datasets/kaggle/sf-salaries
+16 | Tourism Data Analytics | Analyze tourist trends and seasonal patterns. | M1 preprocessing; M2 stats; M3 probability; M4 inference; M5 regression; M6 reporting | Tourism Dataset | https://www.kaggle.com/datasets/khushikyad001/tourism-dataset
+17 | Energy Efficiency Analysis | Study building energy efficiency and influencing factors. | M1 cleaning; M2 EDA; M3 probability; M4 inference; M5 regression; M6 visualization | Energy Dataset | https://archive.ics.uci.edu/ml/datasets/energy+efficiency
+18 | Traffic Flow Analysis | Analyze traffic data to identify congestion patterns. | M1 preprocessing; M2 stats; M3 probability; M4 inference; M5 regression; M6 reporting | Traffic Dataset | https://www.kaggle.com/datasets/hasibalmuzdadid/traffic-data
+19 | Online Shopping Behavior | Analyze user behavior and purchasing decisions. | M1 cleaning; M2 EDA; M3 probability; M4 inference; M5 regression; M6 visualization | Shopping Dataset | https://archive.ics.uci.edu/ml/datasets/online+shoppers+purchasing+intention+dataset
+20 | Social Media Engagement | Analyze likes, shares, comments to understand engagement patterns. | M1 preprocessing; M2 stats; M3 probability; M4 inference; M5 regression; M6 reporting | Social Media Dataset | https://www.kaggle.com/datasets/uciml/facebook-live-sellers-in-thailand
+21 | Banking Marketing Analysis | Analyze marketing campaign success in banking dataset. | M1 cleaning; M2 EDA; M3 probability; M4 inference; M5 regression; M6 visualization | Bank Dataset | https://archive.ics.uci.edu/ml/datasets/bank+marketing
+22 | Flight Delay Analysis | Study airline delays and contributing factors. | M1 preprocessing; M2 stats; M3 probability; M4 inference; M5 regression; M6 reporting | Flight Dataset | https://www.kaggle.com/datasets/usdot/flight-delays
+23 | Weather Data Analysis | Analyze weather variables and their relationships. | M1 cleaning; M2 EDA; M3 probability; M4 inference; M5 regression; M6 visualization | Weather Dataset | https://www.kaggle.com/datasets/muthuj7/weather-dataset
+24 | Smartphone Usage Analysis | Study user activity patterns from smartphone data. | M1 preprocessing; M2 stats; M3 probability; M4 inference; M5 regression; M6 reporting | Smartphone Dataset | https://www.kaggle.com/datasets/uciml/human-activity-recognition-with-smartphones
+25 | Car Price Prediction | Analyze used car dataset and build regression model. | M1 cleaning; M2 EDA; M3 probability; M4 inference; M5 regression; M6 visualization | Car Dataset | https://www.kaggle.com/datasets/nehalbirla/vehicle-dataset-from-cardekho
+Evaluation Type | Evaluation Component | Weightage/Marks | Weightage/Marks | Assessment Dates | Duration (Hours) | CO1 | CO2 | CO3 | CO3 | CO4 | CO4 | CO5 | CO5 | CO6 | CO6
+End Semester
+Summative
+Evaluation
+Total= 40 % | MAJOR PROJECT | Weightage | 16 |  | 100 |  |  |  |  |  | 8 | 8 | 8 | 8 | 
+End Semester
+Summative
+Evaluation
+Total= 40 % | MAJOR PROJECT | Max Marks | 50 |  |  |  |  | 25 | 25 | 25 | 25 |  |  |  | 
+End Semester
+Summative
+Evaluation
+Total= 40 % | End Semester Exam | Weightage | 24 |  | 180 | 6 | 6 | 6 | 6 | 6 |  |  |  |  | 
+End Semester
+Summative
+Evaluation
+Total= 40 % | End Semester Exam | Max Marks | 100 | 25 | 25 | 25 | 25 |  |  |  |  |  |  |  | 
+In Semester
+Formative
+Evaluation
+Total= 24 % | Continuous Evaluation - Lab Exercise | Weightage | 8 |  | 100 |  |  |  |  |  | 4 | 4 | 4 | 4 | 
+In Semester
+Formative
+Evaluation
+Total= 24 % | Continuous Evaluation - Lab Exercise | Max Marks | 50 |  |  |  |  | 25 | 25 | 25 | 25 |  |  |  | 
+In Semester
+Formative
+Evaluation
+Total= 24 % | Home Assignment and Textbook | Weightage | 8 |  | 50 | 2 | 2 | 2 | 2 | 2 |  |  |  |  | 
+In Semester
+Formative
+Evaluation
+Total= 24 % | Home Assignment and Textbook | Max Marks | 40 | 10 | 10 | 10 | 10 |  |  |  |  |  |  |  | 
+In Semester
+Formative
+Evaluation
+Total= 24 % | ALM | Weightage | 8 |  | 50 | 2 | 2 | 2 | 2 | 2 |  |  |  |  | 
+In Semester
+Formative
+Evaluation
+Total= 24 % | ALM | Max Marks | 40 | 10 | 10 | 10 | 10 |  |  |  |  |  |  |  | 
+In Semester
+Summative
+Evaluation
+Total= 36 % | Lab In Semester Exam | Weightage | 8 |  | 100 |  |  |  |  |  | 4 | 4 | 4 | 4 | 
+In Semester
+Summative
+Evaluation
+Total= 36 % | Lab In Semester Exam | Max Marks | 50 |  |  |  |  | 25 | 25 | 25 | 25 |  |  |  | 
+In Semester
+Summative
+Evaluation
+Total= 36 % | Semester in Exam-II | Weightage | 14 |  | 90 |  |  | 7 | 7 | 7 |  |  |  |  | 
+In Semester
+Summative
+Evaluation
+Total= 36 % | Semester in Exam-II | Max Marks | 50 |  |  | 25 | 25 |  |  |  |  |  |  |  | 
+In Semester
+Summative
+Evaluation
+Total= 36 % | Semester in Exam-I | Weightage | 14 |  | 90 | 7 | 7 |  |  |  |  |  |  |  | 
+In Semester
+Summative
+Evaluation
+Total= 36 % | Semester in Exam-I | Max Marks | 50 | 25 | 25 |  |  |  |  |  |  |  |  |  | 

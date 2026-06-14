@@ -1,0 +1,1 @@
+23	Weather Data Analysis	Analyze weather variables and their relationships.	M1 cleaning; M2 EDA; M3 probability; M4 inference; M5 regression; M6 visualization	Weather Dataset	https://www.kaggle.com/datasets/muthuj7/weather-dataset
